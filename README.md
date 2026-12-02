@@ -6,6 +6,10 @@ AnimeVault is a simple command-line application that allows users to organize th
 
 I developed this project to practice Python programming, functions, data structures, file handling, and JSON data persistence.
 
+## DEMO
+
+https://github.com/user-attachments/assets/73daf214-f697-43a7-9bae-923019dfba12
+
 
 ## Features
 
